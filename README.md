@@ -262,16 +262,12 @@ the root library. Run demos with `go -C examples run ./simple` or
 `go -C examples run ./swatch`. `task go-tidy`, `task go-update`, and `task test`
 cover both modules.
 
-Native builds use upstream Bubble Tea v2 from `go.mod`. Browser builds opt into
-`wasm.work`, which pins the fork needed for WASM support. The Taskfile and CI
-select this workspace automatically for both WASM builds. To build the full site directly:
+Native and WASM builds both use upstream Bubble Tea v2 without a replacement.
+Run the following command to build the full site directly.
 
 ```sh
 sh scripts/build-wasm-site.sh
 ```
-
-Applications importing `ntemoji` that target WASM must configure the replacement
-from `wasm.work` in their own module or workspace; Go does not inherit it.
 
 The `booba-assets` tool and example imports use `nimbleterminal.dev/booba`.
 The examples use `examples/internal/demorun` to select the native or WASM launcher and publish their current controls through Booba terminal actions. The tracked page source lives in `site/`.

@@ -5,9 +5,9 @@ cd "$(dirname "$0")/.."
 export GOWORK=off
 mkdir -p web/demos
 for demo in simple swatch; do
-    GOWORK="$PWD/wasm.work" GOOS=js GOARCH=wasm go -C examples build -mod=readonly -o "../web/demos/$demo.wasm" "./$demo"
+    GOOS=js GOARCH=wasm go -C examples build -mod=readonly -o "../web/demos/$demo.wasm" "./$demo"
 done
-GOWORK="$PWD/wasm.work" GOOS=js GOARCH=wasm go build -mod=readonly -o web/demos/convert.wasm ./cmd/emojiwasm
+GOOS=js GOARCH=wasm go build -mod=readonly -o web/demos/convert.wasm ./cmd/emojiwasm
 go -C examples tool booba-assets ../web/
 go -C examples run ./cmd/demo-assets ../web/
 # Always install the tracked showcase over the generated starter page.

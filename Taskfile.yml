@@ -152,8 +152,6 @@ tasks:
       - examples/go.sum
       - go.mod
       - go.sum
-      - wasm.work
-      - wasm.work.sum
       - Taskfile.yml
       - scripts/build-wasm-site.sh
       - site/*
