@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## `v0.4.0` (2026-12-14)
+
+Native and WASM builds now use upstream Bubble Tea v2.3.0. If you added a
+Bubble Tea `replace` directive solely for `ntemoji` WASM support, you can
+remove it from your Go module or workspace.
+
+ * Update the demos and asset tool to Booba v0.14.0 and remove the dedicated `wasm.work` workspace.
+
+ * Refresh Go dependencies in both modules, including Lip Gloss v2.1.1 and Bubble Zone v2.0.1.
+
 ## `v0.3.0` (2026-11-04)
 
 This release hardens terminal display of untrusted text and adds a dedicated
