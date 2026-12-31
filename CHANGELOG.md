@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+ * Require Go 1.27.
+
+ * Update to Bubble Tea v2.4.2 and Lip Gloss v2.1.2, and the demos and asset tool to Booba v0.16.1.
+
 ## `v0.4.0` (2026-12-14)
 
 Native and WASM builds now use upstream Bubble Tea v2.3.0. If you added a

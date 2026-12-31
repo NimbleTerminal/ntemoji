@@ -15,7 +15,7 @@ This module was inspired by the [@madicen's `bubble-color-picker` library](https
 
 ## Installation
 
-Requires Go 1.26.8 or newer.
+Requires Go 1.27 or newer.
 
 ```sh
 go get nimbleterminal.dev/ntemoji
