@@ -1,5 +1,17 @@
 # `ntemoji` CHANGELOG
 
+## `v0.6.0` (2027-01-01)
+
+ * Update the emoji data to Unicode Emoji 18 and CLDR 49.1. That adds 19 emoji, counting skin tones: cracking face, monarch butterfly, pickle, lighthouse, meteor, eraser, net with handle, and leftwards and rightwards thumb signs. All have names in the six bundled languages.
+
+ * CLDR changed a few names, so `Remoji` no longer recognizes the old ones. In English these are the flags of Heard Island & McDonald Islands, St. Helena, Ascension & Tristan da Cunha, and the French Southern and Antarctic Lands. One Spanish, four French and three Chinese names changed too.
+
+ * Lip Gloss and many terminals don't know the new emoji yet and may give them one column instead of two. The default palettes don't include them.
+
+ * `demoji` and `remoji` are on Homebrew again, as `nimbleterminal/tap/ntemoji`, and versions have a GitHub release again, with archives for macOS, Linux and Windows. v0.5.0 is a tag only.
+
+ * The macOS programs are signed and notarized, and a release stops if that fails. Every archive has a signed build provenance attestation.
+
 ## `v0.5.0` (2027-01-01)
 
  * Require Go 1.27.
