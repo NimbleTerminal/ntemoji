@@ -148,7 +148,7 @@ only entry when there are no extra keywords. Unknown values return `nil`.
 Changing the returned slice cannot affect another picker or its search results.
 Search matches both descriptive names and keywords, ignoring case.
 
-Metadata is generated from pinned **CLDR 48.2** English annotations and derived
+Metadata is generated from pinned **CLDR 49.1** English annotations and derived
 annotations. Skin tones, flags, and joined sequences are included. Presentation
 selectors are ignored for lookup, so `❤` and `❤️` share a name and keywords.
 The default palettes remain curated for terminal use; broader metadata coverage
@@ -354,7 +354,7 @@ separate work. The default view remains the compact emoji grid.
 
 Bundled metadata languages are English (`en`), German (`de`), Spanish (`es`), French
 (`fr`), Japanese (`ja`), and Simplified Chinese (`zh`). `Locales()` returns a fresh,
-sorted list. All are extracted from the same pinned CLDR 48.2 release, offline via
+sorted list. All are extracted from the same pinned CLDR 49.1 release, offline via
 `task generate-cldr`.
 
 ```go

@@ -1,11 +1,11 @@
-This product includes annotation data (English, German, Spanish, French, Japanese, and Simplified Chinese) from Unicode CLDR 48.2
-(release-48-2), including tables generated from that data.
+This product includes annotation data (English, German, Spanish, French, Japanese, and Simplified Chinese) from Unicode CLDR 49.1
+(release-49-1), including tables generated from that data.
 
-This product also includes Unicode Emoji 17.0 sequence data and generated tables.
+This product also includes Unicode Emoji 18.0 sequence data and generated tables.
 
-Emoji sequence data: Copyright © 2025 Unicode, Inc.
-Annotation data: Copyright © 1991-2025 Unicode, Inc.
-CLDR distribution: Copyright © 2004-2026 Unicode, Inc.
+Emoji sequence data: Copyright © 2026 Unicode, Inc.
+Annotation data: Copyright © 1991-2026 Unicode, Inc.
+CLDR distribution: Copyright © 2001-2026 Unicode, Inc.
 SPDX-License-Identifier: Unicode-3.0
 
 The accompanying LICENSE.txt is the unmodified license from that release.
@@ -13,9 +13,9 @@ Include this notice and LICENSE.txt with redistributed data or associated
 documentation, including distributions embedding the generated Go tables.
 
 Sources:
-https://unicode.org/Public/17.0.0/emoji/emoji-test.txt
-https://github.com/unicode-org/cldr/blob/release-48-2/common/annotations/en.xml
-https://github.com/unicode-org/cldr/blob/release-48-2/common/annotationsDerived/en.xml
-https://github.com/unicode-org/cldr/tree/release-48-2/common/annotations
-https://github.com/unicode-org/cldr/tree/release-48-2/common/annotationsDerived
-https://github.com/unicode-org/cldr/blob/release-48-2/LICENSE
+https://unicode.org/Public/18.0.0/emoji/emoji-test.txt
+https://github.com/unicode-org/cldr/blob/release-49-1/common/annotations/en.xml
+https://github.com/unicode-org/cldr/blob/release-49-1/common/annotationsDerived/en.xml
+https://github.com/unicode-org/cldr/tree/release-49-1/common/annotations
+https://github.com/unicode-org/cldr/tree/release-49-1/common/annotationsDerived
+https://github.com/unicode-org/cldr/blob/release-49-1/LICENSE

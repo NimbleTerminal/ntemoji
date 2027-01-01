@@ -422,8 +422,8 @@ func TestCanonicalEmojiCoversPinnedRGISet(t *testing.T) {
 			t.Errorf("missing %s: %q", status, emoji)
 		}
 	}
-	if counts["fully-qualified"] != 3944 || counts["component"] != 9 || len(canonicalEmoji) != 3953 {
-		t.Fatalf("unexpected Unicode 17.0 coverage: %v; table has %d entries", counts, len(canonicalEmoji))
+	if counts["fully-qualified"] != 3963 || counts["component"] != 9 || len(canonicalEmoji) != 3972 {
+		t.Fatalf("unexpected Unicode 18.0 coverage: %v; table has %d entries", counts, len(canonicalEmoji))
 	}
-	t.Log("covered all 3,944 fully-qualified emoji and 9 components")
+	t.Log("covered all 3,963 fully-qualified emoji and 9 components")
 }

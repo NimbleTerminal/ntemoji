@@ -1,62 +1,62 @@
 [
   {
     "file": "de-derived.xml",
-    "sha256": "c7511229fdfa1471cecba195ff4a094d70507a320e5364e0edc8ca5c72eeae09",
+    "sha256": "d2b2d279c353cd2b0e29c908339b5536e665436c3fe362e38554ee3a2d15f7d8",
     "locale": "de"
   },
   {
     "file": "de.xml",
-    "sha256": "12eb92612539223d4dcfaec3c45437a31a82022b1c59160873fa4d4439dd7d07",
+    "sha256": "af724a245fc334274db3f6c0b15189d54d1fb339bc60599407baab6079925b88",
     "locale": "de"
   },
   {
     "file": "en-derived.xml",
-    "sha256": "d76bd041c8c9e7b00b716aff8b7d9dbf509877010e191d5efd068be2553e066e",
+    "sha256": "a4a6c1a4c341d94179cb116623c5f44c47400a5bc55da483423ef7430ecf622e",
     "locale": "en"
   },
   {
     "file": "en.xml",
-    "sha256": "8511aadd046fdba2f0ffe590266ced8bbf48175ad139b2675d85d7141057b235",
+    "sha256": "14d0e9bb5003c085250df4ac7bd7ba1e26d92e74174d7a3a2f42dc16e07fb155",
     "locale": "en"
   },
   {
     "file": "es-derived.xml",
-    "sha256": "ea9b3abc0a2c73a815faec1034764b6a503d14638ad4fb9556d8a7341838672c",
+    "sha256": "f436e202a35e123c53afce849662bb6ac8b14bc4225a378394cc00502c5c4aa8",
     "locale": "es"
   },
   {
     "file": "es.xml",
-    "sha256": "fe8384e9cd2ee0998eb00ddf5549272eb5b56739e539ef33fedcd727fce5026a",
+    "sha256": "af090fb0b18517b5692a710e74ff52dcbffe1c18ff5de54e35d8e5f3ba97edd7",
     "locale": "es"
   },
   {
     "file": "fr-derived.xml",
-    "sha256": "f76bab496c0e1a9ae8fc309a6a01a313089ec167289db59c308a33cfd225f78b",
+    "sha256": "68162c5d006c308b1ed99c6dfc8cdebe611e55ccd0addddfe375dce2510d0fcc",
     "locale": "fr"
   },
   {
     "file": "fr.xml",
-    "sha256": "1f20666212945352b3935878f83cf9f58ab479bbf027a76fbead72793943a8b7",
+    "sha256": "0260cb3610c3c3a0aea24093f679f18e8e8f4bb42c8093aac7608ebbde70a6d5",
     "locale": "fr"
   },
   {
     "file": "ja-derived.xml",
-    "sha256": "4f2e1b1e64594cabbe12c6f60cee497863923f49833e1631942f16d015838e67",
+    "sha256": "9e0c15fb0eeae7c7dd088cd082bcf55580a156a0e6b569f2ebc251b7b06c628f",
     "locale": "ja"
   },
   {
     "file": "ja.xml",
-    "sha256": "27b1009d4ca4cb61b68a9e8c52f974629d76d00b95711bd984783bc0f58d3da4",
+    "sha256": "74b6889ca7ad882b547e388a1e36a576ab4bdf00d12f59381eea286be44b15d3",
     "locale": "ja"
   },
   {
     "file": "zh-derived.xml",
-    "sha256": "777acebb7c4ed103c34f5605881a2537656e0a17d9d1127518da7cd54f612bcc",
+    "sha256": "4fff4592df54051e4b8ebe49f17e3b6bd9c951303f99abeb989446b80ef64a1f",
     "locale": "zh"
   },
   {
     "file": "zh.xml",
-    "sha256": "92389f71659998736530c72d4dcc86e453fe0be170cde5c5ad27094cab2a2de8",
+    "sha256": "820de5034133077d2baa31464de0c91e748ae3c659880c2918bf6a55e560a282",
     "locale": "zh"
   }
 ]

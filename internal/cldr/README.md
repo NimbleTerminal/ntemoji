@@ -1,12 +1,12 @@
 # Pinned Unicode CLDR data
 
-These unmodified English annotation files come from **CLDR 48.2**, tag
-`release-48-2` in Unicode's official repository:
+These unmodified English annotation files come from **CLDR 49.1**, tag
+`release-49-1` in Unicode's official repository:
 
 | Local file | Upstream file | SHA-256 |
 | --- | --- | --- |
-| `en.xml` | [common/annotations/en.xml](https://github.com/unicode-org/cldr/blob/release-48-2/common/annotations/en.xml) | `8511aadd046fdba2f0ffe590266ced8bbf48175ad139b2675d85d7141057b235` |
-| `en-derived.xml` | [common/annotationsDerived/en.xml](https://github.com/unicode-org/cldr/blob/release-48-2/common/annotationsDerived/en.xml) | `d76bd041c8c9e7b00b716aff8b7d9dbf509877010e191d5efd068be2553e066e` |
+| `en.xml` | [common/annotations/en.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/annotations/en.xml) | `14d0e9bb5003c085250df4ac7bd7ba1e26d92e74174d7a3a2f42dc16e07fb155` |
+| `en-derived.xml` | [common/annotationsDerived/en.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/annotationsDerived/en.xml) | `a4a6c1a4c341d94179cb116623c5f44c47400a5bc55da483423ef7430ecf622e` |
 
 The snapshot includes emoji, sequences, and other annotated symbols. `type="tts"`
 provides descriptive names; other annotations provide keywords separated by `|`.
@@ -25,7 +25,7 @@ use `metadata_generated.go`; they do not read XML or run the generator. The test
 suite checks that generated declarations and data match the pinned snapshot,
 normalizing string literal spelling and formatting because Go releases use
 different Unicode tables when quoting newer emoji. Comments remain part of the
-comparison. CI runs these checks on Go 1.26.8 and Go 1.27.
+comparison. CI runs these checks on Go 1.27.0 and the newest Go 1.27.
 
 To update, select a published CLDR release, download the two files and its
 `LICENSE`, update the release in `internal/cmd/gencldr/main.go`, hashes in
@@ -33,7 +33,7 @@ To update, select a published CLDR release, download the two files and its
 Additional pinned annotation/derived pairs for `de`, `es`, `fr`, `ja`, and `zh`
 are listed alongside English with SHA-256 hashes in [sources.json](sources.json). Their upstream
 paths are `common/annotations/{locale}.xml` and
-`common/annotationsDerived/{locale}.xml` at the same `release-48-2` tag. Local
+`common/annotationsDerived/{locale}.xml` at the same `release-49-1` tag. Local
 `{locale}-derived.xml` files correspond to the latter. `zh` is Simplified Chinese.
 Generation emits these translations in `locales_generated.go` and checks every
 source checksum and language identity. All files are unmodified upstream XML.
@@ -52,8 +52,8 @@ Keep the [attribution notice](../../third_party/unicode/NOTICE.txt) with redistr
 
 ## Emoji sequence classification
 
-`emoji-test.txt` is the unmodified [Unicode Emoji 17.0 test data](https://unicode.org/Public/17.0.0/emoji/emoji-test.txt).
-SHA-256: `1d8a944f88d7952f7ef7c5167fef3c67995bcae24543949710231b03a201acda`.
+`emoji-test.txt` is the unmodified [Unicode Emoji 18.0 test data](https://unicode.org/Public/18.0.0/emoji/emoji-test.txt).
+SHA-256: `8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a`.
 The generator verifies this digest and extracts fully-qualified sequences and
 the nine named hair/skin-tone components into
 `emoji_sequences_generated.go`. Text conversion uses that table to distinguish
