@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"io"
 	"os"
+	"runtime/debug"
 	"strings"
 
 	"github.com/spf13/pflag"
@@ -13,9 +14,25 @@ import (
 	"nimbleterminal.dev/ntemoji"
 )
 
-// version is what --version prints. Release builds set it with
+// version is what --version prints. A build can set it with
 // -ldflags "-X nimbleterminal.dev/ntemoji/internal/textcli.version=v1.2.3".
+// Left alone, it is the module version that go install records.
 var version = "dev"
+
+func init() {
+	if info, ok := debug.ReadBuildInfo(); ok {
+		version = resolveVersion(version, info.Main.Version)
+	}
+}
+
+// resolveVersion keeps a version set at build time, and otherwise takes the
+// module's, which is empty or "(devel)" when Go does not know it.
+func resolveVersion(set, module string) string {
+	if set != "dev" || module == "" || module == "(devel)" {
+		return set
+	}
+	return module
+}
 
 // Run returns a process exit code: 0 for success, 2 for usage, 1 for I/O errors.
 func Run(reverse bool, args []string, stdin io.Reader, stdout, stderr io.Writer) int {

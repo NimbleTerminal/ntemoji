@@ -88,6 +88,19 @@ func TestPflagSyntax(t *testing.T) {
 	}
 }
 
+func TestVersionComesFromTheModuleWhenNotSet(t *testing.T) {
+	for _, tc := range []struct{ set, module, want string }{
+		{"dev", "v0.5.0", "v0.5.0"},
+		{"dev", "(devel)", "dev"},
+		{"dev", "", "dev"},
+		{"v1.2.3", "v0.5.0", "v1.2.3"},
+	} {
+		if got := resolveVersion(tc.set, tc.module); got != tc.want {
+			t.Errorf("resolveVersion(%q, %q) = %q, want %q", tc.set, tc.module, got, tc.want)
+		}
+	}
+}
+
 func TestVersionFlag(t *testing.T) {
 	t.Cleanup(func(prev string) func() { return func() { version = prev } }(version))
 	version = "v1.2.3"

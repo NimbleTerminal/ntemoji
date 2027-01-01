@@ -4,6 +4,8 @@
 
  * Require Go 1.27.
 
+ * Versions are now published as tags only, without a GitHub release, archives or a Homebrew update. Install `demoji` and `remoji` with `go install`; the Homebrew cask stays at v0.4.0. `--version` prints the version that `go install` recorded.
+
  * Update to Bubble Tea v2.4.2 and Lip Gloss v2.1.2, and the demos and asset tool to Booba v0.16.1.
 
 ## `v0.4.0` (2026-12-14)
